@@ -1,0 +1,27 @@
+Python 3.13.18 | NumPy 2.5.5 | Platform Windows-11-10.0.26300-SP0
+
+=== 1. Exhaustive Labeled Connected Graphs (2 <= n <= 6) ===
+  n=2:     1 connected graphs | eq_orig=1, eq_thm1=0, eq_thm2=0 | max(lam1-R-mu2)=+0.000000
+  n=3:     4 connected graphs | eq_orig=0, eq_thm1=3, eq_thm2=3 | max(lam1-R-mu2)=-1.000000 | non-star max gap Thm1=-1.414214, Thm2=-1.500000
+  n=4:    38 connected graphs | eq_orig=0, eq_thm1=4, eq_thm2=4 | max(lam1-R-mu2)=-1.000000 | non-star max gap Thm1=-0.732051, Thm2=-1.000000
+  n=5:   728 connected graphs | eq_orig=0, eq_thm1=5, eq_thm2=5 | max(lam1-R-mu2)=-1.000000 | non-star max gap Thm1=-1.438447, Thm2=-1.733404
+  n=6: 26704 connected graphs | eq_orig=0, eq_thm1=6, eq_thm2=6 | max(lam1-R-mu2)=-1.000000 | non-star max gap Thm1=-1.236068, Thm2=-1.914354
+  TOTAL exhaustive labeled connected graphs verified (2<=n<=6): 27475 (0 violations)
+
+=== 2. Structured Extremal & Adversarial Random Families (up to n = 100) ===
+  Structured & random graphs verified: 737 (0 violations)
+  Max observed Thm 1 gap: +0.000000000000 (exact 0 on stars)
+  Max observed Thm 2 gap: +0.000000000000 (exact 0 on stars)
+
+=== 3. Singular Schur Complement & Empty-Block Inertia Audit (mu_2 >= d_2) ===
+  Verified 390 (d2, c, a, b) configurations (including 6 singular d2=2,c=1 cases and 120 empty-block cases): 0 failures
+
+=== 4. Ordinary vs. Signless Laplacian (mu_2 vs q_2) Incomparability Witnesses ===
+  K_3: mu_2 = 3.000000, q_2 = 1.000000  => mu_2 > q_2 (diff = +2.000000)
+  Paw (K_3 + pendant edge): mu_2 = 3.000000, q_2 = 2.000000
+  Smallest witness with q_2 > mu_2: n=6, m=6, deg=[3, 3, 2, 2, 1, 1], mu_2=3.000000, q_2=3.506942 (diff=+0.506942)
+
+=== 5. Bollobas-Erdos k >= 2 Induction Step Symbolic/Numeric Check ===
+  Verified k in [2, 59], d in [k, 119]: min ratio = 1.207106781187 at k=2, d=2 (exact bound (sqrt(2)+1)/2 = 1.207106781187)
+
+ALL CHECKS PASSED WITH ZERO VIOLATIONS.
